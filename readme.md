@@ -27,13 +27,17 @@ CropAdvise is an intelligent web application that helps farmers and agricultural
 ### Clone the repository
 
     https://github.com/Chetan-Singh04/CropAdvise.git
-    cd CropAdvise.git
+    cd CropAdvise
 
-# Run the application
+### Install dependencies
+
+    pip install -r requirements.txt
+
+### Run the application
 
     python app.py
 
-# Access the application
+### Access the application
     Open your browser and navigate to http://localhost:5000
 
 # Technology Stack
